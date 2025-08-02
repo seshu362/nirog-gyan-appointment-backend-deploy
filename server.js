@@ -83,7 +83,7 @@ const insertSampleData = async () => {
         {
             name: "Dr. Priya Sharma",
             specialization: "Dermatologist",
-            profileImage: "https://images.unsplash.com/photo-1594824804732-ca8db7531fb0?w=300&h=300&fit=crop&crop=face",
+            profileImage: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=faces&fit=crop&w=300&h=300",
             experience: "12 years",
             qualification: "MBBS, MD (Dermatology)",
             availabilityStatus: "Available Today",
@@ -119,7 +119,7 @@ const insertSampleData = async () => {
         {
             name: "Dr. Kavya Reddy",
             specialization: "Gynecologist",
-            profileImage: "https://images.unsplash.com/photo-1651008376811-b98baee60c1f?w=300&h=300&fit=crop&crop=face",
+            profileImage: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=faces&fit=crop&w=300&h=300",
             experience: "14 years",
             qualification: "MBBS, MD (Gynecology)",
             availabilityStatus: "Available Today",
